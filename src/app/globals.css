@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #1B365D;
+  --navy-dark: #132743;
+  --gold: #d4941c;
+  --gold-light: #fef6e6;
+  --crimson: #c62828;
+  --green: #2e7d32;
+  --surface: #fafafa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface);
+  color: #1e293b;
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
