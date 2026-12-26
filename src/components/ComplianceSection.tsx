@@ -1,19 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
-import { Check, Copy, ExternalLink, ShieldCheck } from "lucide-react";
+import React from "react";
+import { ExternalLink, ShieldCheck } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { siteConfig } from "@/data/siteConfig";
 
 export function ComplianceSection() {
   const { t } = useLanguage();
-  const [copiedId, setCopiedId] = useState<string | null>(null);
-
-  const handleCopy = (id: string, value: string) => {
-    navigator.clipboard?.writeText(value);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId((prev) => (prev === id ? null : prev)), 2000);
-  };
 
   return (
     <section id="compliance" className="scroll-mt-36 bg-[#1B365D] py-16 text-white sm:py-20">
@@ -50,25 +43,8 @@ export function ComplianceSection() {
                 <h3 className="mt-3 text-base font-bold text-white">
                   {t(reg.titleEn, reg.titleMr)}
                 </h3>
-                <div className="mt-2 flex items-center justify-between gap-2 rounded-lg bg-black/20 px-3 py-1.5">
+                <div className="mt-2 rounded-lg bg-black/20 px-3 py-1.5">
                   <p className="font-mono text-sm font-bold text-amber-300">{reg.number}</p>
-                  <button
-                    onClick={() => handleCopy(reg.id, reg.number)}
-                    aria-label={`Copy ${reg.number}`}
-                    className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[11px] font-medium text-slate-200 transition hover:bg-white/15 hover:text-white"
-                  >
-                    {copiedId === reg.id ? (
-                      <>
-                        <Check className="h-3.5 w-3.5 text-emerald-400" />
-                        <span className="text-emerald-300">{t("Copied", "कॉपी केले")}</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="h-3.5 w-3.5" />
-                        <span>{t("Copy", "कॉपी")}</span>
-                      </>
-                    )}
-                  </button>
                 </div>
                 <p className="mt-2.5 text-xs text-slate-300">
                   {t(reg.authorityEn, reg.authorityMr)}
