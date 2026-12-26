@@ -1,0 +1,23 @@
+{
+  "serverInfo": {
+    "name": "sdspmnanded-org",
+    "title": "Shree Dattatraya Shikshn Prasarakmandal Nanded",
+    "version": "1.0.0"
+  },
+  "description": "Public organizational information, statutory CSR/12A/80G credentials, initiatives, annual reports, and contact details for Shree Dattatraya Shikshn Prasarakmandal Nanded.",
+  "endpoint": "https://sdspmnanded.org/.well-known/mcp/server-card.json",
+  "transport": {
+    "type": "webmcp",
+    "url": "https://sdspmnanded.org/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "documentationUrl": "https://sdspmnanded.org/llms.txt"
+}

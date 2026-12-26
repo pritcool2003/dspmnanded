@@ -1,0 +1,17 @@
+# Ensure Markdown and JSON MIME types
+AddType "text/markdown; charset=utf-8" .md
+AddType "application/json; charset=utf-8" .json
+
+# RFC 8288 Link headers advertising llms.txt and Markdown alternate
+<IfModule mod_headers.c>
+  Header add Link "<https://sdspmnanded.org/llms.txt>; rel=\"llms-txt\""
+  Header add Link "<https://sdspmnanded.org/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+  Header append Vary "Accept"
+</IfModule>
+
+# Serve Markdown when agents send Accept: text/markdown on the homepage
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
+</IfModule>

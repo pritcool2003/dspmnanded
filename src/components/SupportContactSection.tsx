@@ -182,7 +182,15 @@ export function SupportContactSection() {
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="mt-5 grid gap-4 sm:grid-cols-2">
+              <form
+                onSubmit={handleSubmit}
+                className="mt-5 grid gap-4 sm:grid-cols-2"
+                {...({
+                  toolname: "submit_ngo_inquiry",
+                  tooldescription:
+                    "Prepare an email inquiry to Shree Dattatraya Shikshn Prasarakmandal Nanded for CSR, 80G donation, volunteering, or school questions.",
+                } as Record<string, string>)}
+              >
                 <input
                   type="text"
                   required

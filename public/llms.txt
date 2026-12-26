@@ -1,0 +1,28 @@
+# Shree Dattatraya Shikshn Prasarakmandal Nanded (DSPM Nanded)
+
+> Registered charitable educational and social welfare NGO serving Nanded district, Maharashtra since 1986. Holds MCA CSR-1 (`CSR00121230`), Income Tax 12A (`AALTS1386CE20261`) & 80G (`AALTS1386CF20261`), and NITI Aayog NGO Darpan (`MH/2026/1288955`).
+
+## Key Pages
+- [Homepage](https://sdspmnanded.org/): Overview, initiatives, multi-year impact metrics, statutory compliance, photo gallery, and CSR/80G inquiry.
+- [Homepage (Markdown)](https://sdspmnanded.org/index.md): Clean Markdown representation of the homepage.
+- [About Us](https://sdspmnanded.org/about/): Historical journey since 1986, founder tribute, milestones, and trustees list.
+- [Contact Us](https://sdspmnanded.org/contact/): Registered office address, phone/WhatsApp, email addresses, and inquiry details.
+- [Terms of Use & Legal](https://sdspmnanded.org/terms/): Statutory registrations, CSR/80G disclosures, and terms of use.
+- [Privacy Policy](https://sdspmnanded.org/privacy-policy/): Data handling and cookie-free language preference policy.
+
+## Statutory Registrations & Compliance PDFs
+- [MCA CSR-1 Certificate (CSR00121230)](https://sdspmnanded.org/compliance/MCA_CSR1_Certificate_CSR00121230.pdf)
+- [80G Tax Exemption Certificate (AALTS1386CF20261)](https://sdspmnanded.org/compliance/80G_Provisional_Certificate.pdf)
+- [12A Charitable Registration Certificate (AALTS1386CE20261)](https://sdspmnanded.org/compliance/12A_Provisional_Certificate.pdf)
+- [NITI Aayog NGO Darpan Profile (MH/2026/1288955)](https://sdspmnanded.org/compliance/NITI_Aayog_NGO_Darpan_Profile.pdf)
+- [Office Bearers & Trustees List](https://sdspmnanded.org/compliance/Trustees_Office_Bearers_List.pdf)
+
+## Annual Activity Reports
+- [Annual Activity Report 2025–2026](https://sdspmnanded.org/reports/DSPM_Dattatriya_Shikshan_Prasarak_Mandal_Activity_Report_2025-26.docx)
+- [Annual Activity Report 2024–2025](https://sdspmnanded.org/reports/DSPM_Dattatriya_Shikshan_Prasarak_Mandal_Activity_Report_2024-25.docx)
+- [Annual Activity Report 2023–2024](https://sdspmnanded.org/reports/DSPM_Dattatriya_Shikshan_Prasarak_Mandal_Activity_Report_2023-24.docx)
+
+## Contact
+- Address: Shri Chhatrapati Shivaji Vidyalaya, Near Hadco Bus Stop, CIDCO-2, Nanded - 431603, Maharashtra, India
+- Phone: +91 9579767984
+- Email: shridsp1288@gmail.com, shrichshivaji87@gmail.com

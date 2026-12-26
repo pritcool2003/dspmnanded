@@ -48,8 +48,8 @@ export function Footer() {
           </h4>
           <ul className="mt-4 space-y-2.5 text-sm">
             <li>
-              <Link href="/#about" className="hover:text-white">
-                {t("Our Story & Historical Journey", "संस्थेची ऐतिहासिक वाटचाल")}
+              <Link href="/about/" className="hover:text-white">
+                {t("About Us & Historical Journey", "संस्थेची ऐतिहासिक वाटचाल")}
               </Link>
             </li>
             <li>
@@ -73,8 +73,18 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <Link href="/#support" className="hover:text-white">
-                {t("CSR Partnerships & 80G Support", "CSR भागीदारी व ८०जी सहकार्य")}
+              <Link href="/contact/" className="hover:text-white">
+                {t("Contact & CSR / 80G Support", "संपर्क व CSR / ८०जी सहकार्य")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/terms/" className="hover:text-white">
+                {t("Terms of Use & Legal Disclosures", "वापराच्या अटी व कायदेशीर माहिती")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/privacy-policy/" className="hover:text-white">
+                {t("Privacy Policy", "गोपनीयता धोरण")}
               </Link>
             </li>
           </ul>
