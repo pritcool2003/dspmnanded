@@ -42,7 +42,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-stone-200 bg-white/95 backdrop-blur">
       {/* Top Trust Strip */}
-      <div className="bg-[#1B365D] px-4 py-1.5 text-center text-[11px] font-medium tracking-wide text-slate-100">
+      <div className="bg-[#1B365D] px-3 py-1.5 text-center text-[10px] font-medium leading-snug tracking-wide text-slate-100 sm:px-4 sm:text-[11px]">
         <span>
           {t(
             "Registered NGO Since 1986 • MCA CSR-1: CSR00121230 • 80G & 12A Approved • NITI Aayog Darpan: MH/2026/1288955",
@@ -51,30 +51,33 @@ export function Navbar() {
         </span>
       </div>
 
-      {/* Centered Brand Row */}
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative flex items-center justify-center py-2.5">
+      {/* Brand Row */}
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-2 py-2 lg:justify-center lg:py-2.5">
           {/* Mobile Menu Button (left on mobile) */}
           <button
             onClick={() => setOpen(!open)}
             aria-label="Toggle Menu"
-            className="absolute left-0 rounded-lg p-2 text-slate-700 hover:bg-stone-100 lg:hidden"
+            className="shrink-0 rounded-lg p-1.5 text-slate-700 hover:bg-stone-100 lg:hidden"
           >
             {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
 
-          {/* Centered Logo & NGO Name */}
-          <Link href="/" className="flex flex-col items-center text-center sm:flex-row sm:gap-3 sm:text-left">
+          {/* Logo & NGO Name */}
+          <Link
+            href="/"
+            className="flex min-w-0 flex-1 items-center justify-center gap-2 text-left sm:gap-3 lg:flex-initial"
+          >
             <img
               src="/images/logo.jpg"
               alt={siteConfig.nameEn}
-              className="h-11 w-11 rounded-full border-2 border-[#C6862B]/60 object-cover shadow-sm"
+              className="h-9 w-9 shrink-0 rounded-full border-2 border-[#C6862B]/60 object-cover shadow-sm sm:h-11 sm:w-11"
             />
-            <div>
-              <p className="text-base font-extrabold tracking-tight text-[#1B365D] sm:text-lg lg:text-xl">
+            <div className="min-w-0">
+              <p className="text-[13px] font-extrabold leading-tight tracking-tight text-[#1B365D] sm:text-lg lg:text-xl">
                 {t(siteConfig.nameEn, siteConfig.nameMr)}
               </p>
-              <p className="text-[11px] font-semibold tracking-wide text-[#C6862B] sm:text-center">
+              <p className="mt-0.5 text-[10px] font-semibold leading-tight tracking-wide text-[#C6862B] sm:text-[11px] lg:text-center">
                 {t(siteConfig.taglineEn, siteConfig.taglineMr)}
               </p>
             </div>
@@ -84,7 +87,7 @@ export function Navbar() {
           <button
             onClick={toggleLang}
             aria-label="Toggle Language"
-            className="absolute right-0 inline-flex items-center gap-1 rounded-full border border-stone-300 px-2.5 py-1 text-xs font-semibold text-slate-700 lg:hidden"
+            className="inline-flex shrink-0 items-center gap-1 rounded-full border border-stone-300 px-2.5 py-1 text-xs font-semibold text-slate-700 lg:hidden"
           >
             <Globe className="h-3.5 w-3.5" />
             {lang === "en" ? "मराठी" : "EN"}

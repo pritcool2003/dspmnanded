@@ -59,8 +59,8 @@ export function HeroSection() {
     <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F4] to-[#F2EDE4]">
       <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 py-8 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-10">
         <div className="lg:col-span-7">
-          <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#C6862B]/40 bg-[#C6862B]/10 px-3 py-1 text-xs font-bold text-[#8E5B12]">
-            <ShieldCheck className="h-3.5 w-3.5 text-[#C6862B]" />
+          <div className="inline-flex items-start gap-2 rounded-2xl border border-[#C6862B]/40 bg-[#C6862B]/10 px-3 py-1.5 text-xs font-bold text-[#8E5B12] sm:items-center sm:rounded-full sm:py-1">
+            <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#C6862B] sm:mt-0" />
             <span>
               {t(
                 "Est. 24 March 1986 • CSR-1 (CSR00121230) • 80G & 12A Approved",
@@ -87,17 +87,17 @@ export function HeroSection() {
             )}
           </p>
 
-          <div className="mt-5 flex flex-wrap gap-3.5">
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-3.5">
             <Link
               href="/#initiatives"
-              className="inline-flex items-center gap-2 rounded-full bg-[#1B365D] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#132743]"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#1B365D] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#132743] sm:w-auto"
             >
               {t("Explore Our Initiatives", "आमचे उपक्रम पहा")}
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/#compliance"
-              className="inline-flex items-center gap-2 rounded-full border border-[#1B365D]/30 bg-white px-6 py-3 text-sm font-semibold text-[#1B365D] shadow-sm transition hover:border-[#1B365D] hover:bg-stone-50"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#1B365D]/30 bg-white px-6 py-3 text-sm font-semibold text-[#1B365D] shadow-sm transition hover:border-[#1B365D] hover:bg-stone-50 sm:w-auto"
             >
               {t("CSR & 80G Credentials", "CSR व ८०जी नोंदणी तपशील")}
             </Link>
