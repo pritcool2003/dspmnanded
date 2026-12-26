@@ -49,7 +49,7 @@ export function GallerySection() {
   }, [lightboxIdx, prevLightbox, nextLightbox]);
 
   return (
-    <section id="gallery" className="scroll-mt-36 bg-[#F3EFE7] py-16 sm:py-20">
+    <section id="gallery" className="scroll-mt-40 bg-[#F3EFE7] py-12 sm:scroll-mt-36 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -70,7 +70,7 @@ export function GallerySection() {
         </div>
 
         {/* Category Filter Pills */}
-        <div className="mt-6 flex flex-wrap gap-2">
+        <div className="mt-6 flex flex-nowrap gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible sm:pb-0">
           {categories.map((cat) => (
             <button
               key={cat.id}
@@ -79,7 +79,7 @@ export function GallerySection() {
                 setShowAll(false);
                 setLightboxIdx(null);
               }}
-              className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
+              className={`shrink-0 rounded-full px-4 py-1.5 text-xs font-semibold transition ${
                 activeCat === cat.id
                   ? "bg-[#1B365D] text-white shadow-sm"
                   : "border border-stone-300 bg-white text-slate-700 hover:border-[#1B365D]"
@@ -100,7 +100,7 @@ export function GallerySection() {
                 onClick={() => setLightboxIdx(idx)}
                 className="group overflow-hidden rounded-2xl border border-stone-200 bg-white text-left shadow-sm transition hover:shadow-md"
               >
-                <div className="h-56 w-full overflow-hidden bg-stone-100">
+                <div className="aspect-[4/3] w-full overflow-hidden bg-stone-100">
                   <img
                     src={item.src}
                     alt={t(item.titleEn, item.titleMr)}
@@ -157,16 +157,16 @@ export function GallerySection() {
                 <button
                   onClick={prevLightbox}
                   aria-label="Previous image"
-                  className="absolute left-4 top-1/2 z-10 -translate-y-1/2 rounded-full bg-black/65 p-2 text-white transition hover:bg-black"
+                  className="absolute left-2 top-1/2 z-10 -translate-y-1/2 rounded-full bg-black/65 p-1.5 text-white transition hover:bg-black sm:left-4 sm:p-2"
                 >
-                  <ChevronLeft className="h-5 w-5" />
+                  <ChevronLeft className="h-4 w-4 sm:h-5 sm:w-5" />
                 </button>
                 <button
                   onClick={nextLightbox}
                   aria-label="Next image"
-                  className="absolute right-4 top-1/2 z-10 -translate-y-1/2 rounded-full bg-black/65 p-2 text-white transition hover:bg-black"
+                  className="absolute right-2 top-1/2 z-10 -translate-y-1/2 rounded-full bg-black/65 p-1.5 text-white transition hover:bg-black sm:right-4 sm:p-2"
                 >
-                  <ChevronRight className="h-5 w-5" />
+                  <ChevronRight className="h-4 w-4 sm:h-5 sm:w-5" />
                 </button>
               </>
             )}

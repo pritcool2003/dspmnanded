@@ -29,7 +29,7 @@ export function Footer() {
               </p>
             </div>
           </div>
-          <p className="mt-4 text-sm leading-relaxed text-slate-300">
+          <p className="mt-4 text-justify text-sm leading-relaxed text-slate-300 hyphens-auto">
             {t(
               "Serving communities across Nanded district since 1986 through quality education, public health awareness, women's empowerment, and holistic rural development.",
               "१९८६ पासून नांदेड जिल्ह्यात गुणवत्तापूर्ण शिक्षण, आरोग्य जनजागृती, महिला सक्षमीकरण आणि सर्वांगीण ग्रामीण विकासासाठी कार्यरत."
@@ -94,7 +94,7 @@ export function Footer() {
               <Mail className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
               <div className="flex flex-col gap-1">
                 {siteConfig.contact.emails.map((email) => (
-                  <a key={email} href={`mailto:${email}`} className="hover:text-white">
+                  <a key={email} href={`mailto:${email}`} className="break-all hover:text-white">
                     {email}
                   </a>
                 ))}

@@ -9,7 +9,7 @@ export function ImpactSection() {
   const { t } = useLanguage();
 
   return (
-    <section id="impact" className="scroll-mt-36 bg-white py-16 sm:py-20">
+    <section id="impact" className="scroll-mt-40 bg-white py-12 sm:scroll-mt-36 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-widest text-[#C6862B]">
@@ -21,7 +21,7 @@ export function ImpactSection() {
               "तीन वर्षांचा कार्यप्रभाव (२०२३–२०२६)"
             )}
           </h2>
-          <p className="mt-3 text-base text-slate-600">
+          <p className="mt-3 text-justify text-base text-slate-600 hyphens-auto">
             {t(
               "Verified beneficiary metrics from our Annual Activity Reports across Nanded district.",
               "नांदेड जिल्ह्यातील आमच्या वार्षिक कार्य अहवालांमधील प्रमाणित आकडेवारी."
@@ -30,7 +30,10 @@ export function ImpactSection() {
         </div>
 
         {/* Comparison Table */}
-        <div className="mt-10 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+        <p className="mt-8 text-right text-[11px] font-medium text-slate-500 sm:hidden">
+          {t("Swipe table →", "पुढे सरकवा →")}
+        </p>
+        <div className="mt-2 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm sm:mt-10">
           <table className="w-full min-w-[600px] border-collapse text-left text-sm">
             <thead>
               <tr className="bg-[#1B365D] text-white">
@@ -76,7 +79,7 @@ export function ImpactSection() {
                 <h3 className="mt-3 text-lg font-bold text-[#1B365D]">
                   {t(rep.titleEn, rep.titleMr)}
                 </h3>
-                <p className="mt-2 text-sm text-slate-600">
+                <p className="mt-2 text-justify text-sm text-slate-600 hyphens-auto">
                   {t(rep.highlightEn, rep.highlightMr)}
                 </p>
               </div>

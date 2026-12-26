@@ -80,7 +80,7 @@ export function HeroSection() {
             {t(siteConfig.taglineEn, siteConfig.taglineMr)}
           </p>
 
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-700 sm:text-base">
+          <p className="mt-3 max-w-2xl text-justify text-sm leading-relaxed text-slate-700 hyphens-auto sm:text-base">
             {t(
               "For nearly four decades since 1986, Shree Dattatraya Shikshn Prasarakmandal Nanded has served grassroots communities through schools, girls' education, TB & HIV/AIDS awareness, women's self-help groups, and folk arts.",
               "१९८६ पासून गेल्या चार दशकांपासून नांदेड जिल्ह्यात शाळा, मुलींचे शिक्षण, क्षयरोग व HIV/AIDS जनजागृती, महिला बचत गट आणि लोककला पथकाच्या माध्यमातून समाजसेवेचे कार्य अखंड सुरू आहे."
@@ -111,13 +111,13 @@ export function HeroSection() {
             onMouseLeave={() => setPaused(false)}
             className="relative overflow-hidden rounded-2xl border border-stone-200 bg-white p-3 shadow-lg"
           >
-            <div className="relative h-56 w-full overflow-hidden rounded-xl sm:h-64">
+            <div className="relative h-56 w-full overflow-hidden rounded-xl sm:h-64 lg:h-72">
               {heroSlides.map((slide, idx) => (
                 <img
                   key={slide.src}
                   src={slide.src}
                   alt={t(slide.captionEn, slide.captionMr)}
-                  className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${
+                  className={`absolute inset-0 h-full w-full object-cover object-top transition-opacity duration-700 ${
                     idx === current ? "opacity-100" : "pointer-events-none opacity-0"
                   }`}
                 />
@@ -134,14 +134,14 @@ export function HeroSection() {
               <button
                 onClick={prevSlide}
                 aria-label="Previous slide"
-                className="absolute left-2.5 top-1/2 -translate-y-1/2 rounded-full bg-white/85 p-1.5 text-[#1B365D] shadow transition hover:bg-white"
+                className="absolute left-2 top-1/3 -translate-y-1/2 rounded-full bg-white/85 p-1.5 text-[#1B365D] shadow transition hover:bg-white sm:left-2.5 sm:top-1/2"
               >
                 <ChevronLeft className="h-4 w-4" />
               </button>
               <button
                 onClick={nextSlide}
                 aria-label="Next slide"
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full bg-white/85 p-1.5 text-[#1B365D] shadow transition hover:bg-white"
+                className="absolute right-2 top-1/3 -translate-y-1/2 rounded-full bg-white/85 p-1.5 text-[#1B365D] shadow transition hover:bg-white sm:right-2.5 sm:top-1/2"
               >
                 <ChevronRight className="h-4 w-4" />
               </button>
@@ -161,18 +161,18 @@ export function HeroSection() {
               ))}
             </div>
 
-            <div className="mt-2.5 grid grid-cols-3 gap-2 text-center text-xs">
-              <div className="rounded-lg bg-[#FAF8F4] p-2.5 text-[#1B365D]">
+            <div className="mt-2.5 grid grid-cols-3 gap-1.5 text-center text-[11px] sm:gap-2 sm:text-xs">
+              <div className="rounded-lg bg-[#FAF8F4] p-2 text-[#1B365D] sm:p-2.5">
                 <BookOpen className="mx-auto h-4 w-4 text-[#C6862B]" />
-                <p className="mt-1 font-bold">{t("3 Schools", "३ शाळा")}</p>
+                <p className="mt-1 font-bold leading-tight">{t("3 Schools", "३ शाळा")}</p>
               </div>
-              <div className="rounded-lg bg-[#FAF8F4] p-2.5 text-[#1B365D]">
+              <div className="rounded-lg bg-[#FAF8F4] p-2 text-[#1B365D] sm:p-2.5">
                 <HeartPulse className="mx-auto h-4 w-4 text-[#B83232]" />
-                <p className="mt-1 font-bold">{t("TB & HIV Care", "आरोग्य सेवा")}</p>
+                <p className="mt-1 font-bold leading-tight">{t("TB & HIV Care", "आरोग्य सेवा")}</p>
               </div>
-              <div className="rounded-lg bg-[#FAF8F4] p-2.5 text-[#1B365D]">
+              <div className="rounded-lg bg-[#FAF8F4] p-2 text-[#1B365D] sm:p-2.5">
                 <Award className="mx-auto h-4 w-4 text-[#2F6F4E]" />
-                <p className="mt-1 font-bold">{t("180+ SHG Women", "१८०+ बचत गट")}</p>
+                <p className="mt-1 font-bold leading-tight">{t("180+ SHG Women", "१८०+ बचत गट")}</p>
               </div>
             </div>
           </div>

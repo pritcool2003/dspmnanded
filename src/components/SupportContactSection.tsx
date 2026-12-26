@@ -26,7 +26,7 @@ export function SupportContactSection() {
   };
 
   return (
-    <section id="support" className="scroll-mt-36 bg-white py-16 sm:py-20">
+    <section id="support" className="scroll-mt-40 bg-white py-12 sm:scroll-mt-36 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Support / 80G & CSR Banner */}
         <div className="grid gap-8 rounded-3xl border border-amber-200 bg-gradient-to-br from-[#FEF6E6] to-white p-6 shadow-sm sm:p-10 lg:grid-cols-12">
@@ -41,7 +41,7 @@ export function SupportContactSection() {
                 "आमच्या कार्यात सहभागी व्हा किंवा आर्थिक सहकार्य करा"
               )}
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-base">
+            <p className="mt-3 text-justify text-sm leading-relaxed text-slate-700 hyphens-auto sm:text-base">
               {t(
                 "Contributions to Shree Dattatraya Shikshn Prasarakmandal Nanded qualify for 80G tax deduction (URN: AALTS1386CF20261) and corporate CSR funding (MCA CSR-1: CSR00121230).",
                 "संस्थेला दिलेली देणगी ८०जी (80G) कर सवलतीस पात्र आहे (URN: AALTS1386CF20261) तसेच संस्था कॉर्पोरेट CSR प्रकल्पांसाठी नोंदणीकृत आहे (CSR00121230)."
@@ -50,7 +50,7 @@ export function SupportContactSection() {
 
             {/* Bank & UPI Placeholder Card */}
             <div className="mt-6 rounded-2xl border border-stone-200 bg-white p-5">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <h3 className="flex items-center gap-2 text-sm font-bold text-[#1B365D]">
                   <Building2 className="h-4 w-4 text-[#C6862B]" />
                   {t("Bank Transfer / UPI Details", "बँक खाते / UPI तपशील")}
@@ -96,7 +96,7 @@ export function SupportContactSection() {
             <p className="mt-4 text-sm font-bold text-[#1B365D]">
               {t("UPI QR Code (Placeholder)", "UPI QR कोड (लवकरच उपलब्ध)")}
             </p>
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1 text-justify text-xs text-slate-500 hyphens-auto">
               {t(
                 "Official QR code & bank details will be updated here shortly. Please contact us for 80G receipts or CSR proposals.",
                 "अधिकृत QR कोड व बँक तपशील लवकरच येथे जोडले जातील. ८०जी पावती व CSR प्रस्तावासाठी कृपया संपर्क साधा."
@@ -106,7 +106,7 @@ export function SupportContactSection() {
         </div>
 
         {/* Contact & Inquiry Grid */}
-        <div id="contact" className="scroll-mt-36 mt-16 grid gap-10 lg:grid-cols-12">
+        <div id="contact" className="scroll-mt-40 mt-14 grid gap-10 sm:scroll-mt-36 lg:mt-16 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <span className="text-xs font-bold uppercase tracking-widest text-[#C6862B]">
               {t("Get in Touch", "संपर्क साधा")}
@@ -131,7 +131,7 @@ export function SupportContactSection() {
                       <a
                         key={item}
                         href={`mailto:${item}`}
-                        className="font-medium text-[#1B365D] hover:underline"
+                        className="break-all font-medium text-[#1B365D] hover:underline"
                       >
                         {item}
                       </a>

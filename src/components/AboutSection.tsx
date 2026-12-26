@@ -10,7 +10,7 @@ export function AboutSection() {
   const { lang, t } = useLanguage();
 
   return (
-    <section id="about" className="scroll-mt-36 bg-white py-16 sm:py-20">
+    <section id="about" className="scroll-mt-40 bg-white py-12 sm:scroll-mt-36 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Historical Narrative */}
         <div className="grid items-start gap-12 lg:grid-cols-12">
@@ -21,7 +21,7 @@ export function AboutSection() {
             <h2 className="mt-2 text-3xl font-extrabold text-[#1B365D] sm:text-4xl">
               {t(historyNarrative.titleEn, historyNarrative.titleMr)}
             </h2>
-            <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-700">
+            <div className="mt-6 space-y-4 text-justify text-base leading-relaxed text-slate-700 hyphens-auto">
               {(lang === "mr"
                 ? historyNarrative.paragraphsMr
                 : historyNarrative.paragraphsEn
@@ -41,7 +41,7 @@ export function AboutSection() {
               <h3 className="mt-2 text-xl font-bold text-[#1B365D]">
                 {t(siteConfig.founderEn, siteConfig.founderMr)}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-700">
+              <p className="mt-3 text-justify text-sm leading-relaxed text-slate-700 hyphens-auto">
                 {t(
                   "Inspired by selfless social service, Late Shri Gangadharrao Mahagave laid the foundation of the Mandal in 1986. His pioneering work included repairing village schools, building community halls, organizing rural youth, and forming women's self-help groups for economic independence.",
                   "निःस्वार्थ समाजसेवेच्या प्रेरणेतून कै. श्री गंगाधरराव महागावे यांनी १९८६ मध्ये संस्थेची स्थापना केली. गावातील शाळांची दुरुस्ती, समाज मंदिरांचे बांधकाम, ग्रामीण युवकांना मार्गदर्शन आणि महिला बचत गटांच्या माध्यमातून त्यांनी भरीव कार्य उभे केले."
@@ -82,7 +82,7 @@ export function AboutSection() {
                 <h4 className="mt-3 text-base font-bold text-[#1B365D]">
                   {t(m.titleEn, m.titleMr)}
                 </h4>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                <p className="mt-2 text-justify text-sm leading-relaxed text-slate-600 hyphens-auto">
                   {t(m.descEn, m.descMr)}
                 </p>
               </div>
@@ -109,7 +109,10 @@ export function AboutSection() {
             </a>
           </div>
 
-          <div className="mt-6 overflow-x-auto">
+          <p className="mt-4 text-right text-[11px] font-medium text-slate-500 sm:hidden">
+            {t("Swipe table →", "पुढे सरकवा →")}
+          </p>
+          <div className="mt-2 overflow-x-auto sm:mt-6">
             <table className="w-full min-w-[540px] border-collapse text-left text-sm">
               <thead>
                 <tr className="border-b border-slate-300 bg-white text-xs font-bold uppercase text-slate-600">
@@ -126,7 +129,7 @@ export function AboutSection() {
                       {t(tr.nameEn, tr.nameMr)}
                     </td>
                     <td className="px-4 py-3">
-                      <span className="inline-block rounded-full bg-[#1B365D]/10 px-3 py-0.5 text-xs font-semibold text-[#1B365D]">
+                      <span className="inline-block whitespace-nowrap rounded-full bg-[#1B365D]/10 px-3 py-0.5 text-xs font-semibold text-[#1B365D]">
                         {t(tr.roleEn, tr.roleMr)}
                       </span>
                     </td>

@@ -77,7 +77,7 @@ export function Navbar() {
               <p className="text-[13px] font-extrabold leading-tight tracking-tight text-[#1B365D] sm:text-lg lg:text-xl">
                 {t(siteConfig.nameEn, siteConfig.nameMr)}
               </p>
-              <p className="mt-0.5 text-[10px] font-semibold leading-tight tracking-wide text-[#C6862B] sm:text-[11px] lg:text-center">
+              <p className="mt-0.5 text-[10px] font-semibold leading-tight tracking-wide text-[#C6862B] sm:text-[11px] lg:text-left">
                 {t(siteConfig.taglineEn, siteConfig.taglineMr)}
               </p>
             </div>

@@ -9,7 +9,7 @@ export function ComplianceSection() {
   const { t } = useLanguage();
 
   return (
-    <section id="compliance" className="scroll-mt-36 bg-[#1B365D] py-16 text-white sm:py-20">
+    <section id="compliance" className="scroll-mt-40 bg-[#1B365D] py-12 text-white sm:scroll-mt-36 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-widest text-amber-400">
@@ -21,7 +21,7 @@ export function ComplianceSection() {
               "शासकीय नोंदणी व CSR पात्रता प्रमाणपत्रे"
             )}
           </h2>
-          <p className="mt-3 text-base text-slate-300">
+          <p className="mt-3 text-justify text-base text-slate-300 hyphens-auto">
             {t(
               "Verified legal credentials enabling corporate CSR partnerships and 80G tax-exempt contributions.",
               "कॉर्पोरेट CSR भागीदारी आणि ८०जी (80G) कर सवलत देणग्यांसाठी सर्व अधिकृत शासकीय नोंदणी प्रमाणपत्रे."

@@ -16,7 +16,7 @@ export function InitiativesSection() {
   const { lang, t } = useLanguage();
 
   return (
-    <section id="initiatives" className="scroll-mt-36 bg-[#F3EFE7] py-16 sm:py-20">
+    <section id="initiatives" className="scroll-mt-40 bg-[#F3EFE7] py-12 sm:scroll-mt-36 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-widest text-[#C6862B]">
@@ -28,7 +28,7 @@ export function InitiativesSection() {
               "तळागाळातील समाजविकासाचे चार आधारस्तंभ"
             )}
           </h2>
-          <p className="mt-3 text-base text-slate-600">
+          <p className="mt-3 text-justify text-base text-slate-600 hyphens-auto">
             {t(
               "From operating schools and digital classrooms to running TB/HIV awareness drives and women's self-help groups across Nanded district.",
               "नांदेड जिल्ह्यात शाळा व डिजिटल शिक्षणापासून ते क्षयरोग, HIV/AIDS जनजागृती आणि महिला बचत गटांपर्यंत सर्वसमावेशक कार्य."
@@ -58,7 +58,7 @@ export function InitiativesSection() {
               </div>
 
               <div className="flex flex-1 flex-col p-6">
-                <p className="text-sm leading-relaxed text-slate-700">
+                <p className="text-justify text-sm leading-relaxed text-slate-700 hyphens-auto">
                   {t(item.summaryEn, item.summaryMr)}
                 </p>
 
